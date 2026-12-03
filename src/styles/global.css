@@ -1,4 +1,5 @@
 @import url("/fonts/inter/inter.css");
+@import url("/src/themes/monokai/monokai.css");
 @import "tailwindcss";
 @font-face {
   font-family: "Symbols Nerd Font";
@@ -9,17 +10,14 @@
 
 
 :root {
-  --color-void: #0F0F0F;
-  --color-coffee: #221F22;
-  --color-amber: #F6B446;
-  --color-amber-muted: #D49A45;
-
-  font-family: 'Inter', sans-serif
+  font-family: 'Inter', sans-serif;
 }
 
+
+
 html {
-  background-color: #19181A;
-  color: #E8E1D6;
+  background-color: var(--color-bg);
+  color: var(--color-fg);
   padding : 40px;
 }
 
@@ -81,14 +79,10 @@ p {
 
 a {
   font-style: underline;
-  color : --var(--color-amber-muted);
+  color : var(--mono-orange-alt);
 }
 
 blockquote {
-
-}
-
-code {
 
 }
 
@@ -105,10 +99,6 @@ ol {
 }
 
 li {
-
-}
-
-strong {
 
 }
 
@@ -154,7 +144,7 @@ hr {
   .mobile-content {
     padding: 5%;
   }
-  
+
   .desktop {
     display: none;
   }

@@ -1,0 +1,25 @@
+/* shout out to https://github.com/jackiekaye89/monokaize */
+:root{
+    --color-bg: #272822;
+    --color-fg: #ffffff;
+    --mono-dark: #101010;
+
+    --mono-pink: #960050;
+    --mono-green: #66aa11;
+    --mono-orange: #c47f2c;
+    --mono-blue: #30909b;
+    --mono-purple: #7e40a5;
+    --mono-blue-alt: #89b6e2;
+    --mono-grey-alt: #9999aa;
+    --mono-warm-grey: #75715e;
+    --mono-hot-pink: #ff0090;
+    --mono-green-alt: #80ff00;
+    --mono-orange-alt: #ffba68;
+    --mono-blue-alt2: #5f5fee;
+    --mono-purple-alt: #bb88dd;
+    --mono-blue-alt3: #4eb4fa;
+}
+
+html  {
+
+}
