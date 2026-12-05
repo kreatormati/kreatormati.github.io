@@ -1,27 +1,35 @@
 ---
-const { title, url, pubDate, tags} = Astro.props;
-import { defineCollection } from 'astro:content';
+const { title, url, pubDate, tags } = Astro.props;
 ---
-<style>
 
+<style>
   li {
     padding: 10px;
     list-style-type: square;
   }
 
-  ul {
-    padding: 1px 1px;
-    list-style-type: none;
-    list-style-position: inside;
+  .tag {
+    display: inline-block;
+    background: #e2e8f0;
+    padding: 2px 8px;
+    border-radius: 4px;
+    margin-right: 4px;
+    font-size: 0.875rem;
+  }
+
+  .date {
+    color: #6b7280;
+    font-size: 0.875rem;
+    margin-left: 8px;
   }
 </style>
 
-  <ul>
-      <li>
-    <a href={url}>{title}</a>
-    <p>{tags}</p>
-    <a href="">{pubDate}</a>
-  </li>
-
-  </ul>
-
+<li>
+  <a href={url}>{title}</a>
+  {tags && tags.length > 0 && (
+    <p>
+      {tags.map(tag => <span class="tag">{tag}</span>)}
+    </p>
+  )}
+  <span class="date">{pubDate?.toLocaleDateString()}</span>
+</li>

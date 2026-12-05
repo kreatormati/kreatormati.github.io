@@ -1,14 +1,15 @@
 ---
-const { frontmatter } = Astro.props;
+const { title, description, img } = Astro.props;
 import Layout from "../layouts/layout.astro";
 ---
-<Layout title={frontmatter.title}>
-<div class="p-1">
-    <h1 class="text-5xl p-10">{frontmatter.title}</h1>
+
+<Layout title={title}>
+  <div class="p-1">
+    <h1 class="text-5xl p-10">{title}</h1>
     <hr>
-    <img src={frontmatter.img} alt="">
+    {img && <img src={img} alt="" />}
     <div class="blog-content mobile-content">
-      <slot /> 
+      <slot />
     </div>
-</div>
+  </div>
 </Layout>

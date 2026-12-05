@@ -1,12 +1,24 @@
 ---
 import Layout from "../layouts/layout.astro";
-const allPosts = Object.values(import.meta.glob('../content/posts/*.md', { eager: true }));
+import BlogLink from "../components/bloglink.astro";
+import { getCollection } from 'astro:content';
+
 const title = "Blog";
+const allPosts = (await getCollection('posts')).sort(
+  (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
+);
 ---
+
 <Layout title={title}>
   <h1 class="text-3xl font-bold mb-4">{title}</h1>
-    <ul>
-    {allPosts.map((post: any) => <li><a href={post.url}>{post.frontmatter.title}</a>
-    </li>)}
-    </ul>
-</Layout> 
+  <ul>
+    {allPosts.map((post) => (
+      <BlogLink
+        url={`/posts/${post.id}/`}
+        title={post.data.title}
+        pubDate={post.data.pubDate}
+        tags={post.data.tags}
+      />
+    ))}
+  </ul>
+</Layout>
