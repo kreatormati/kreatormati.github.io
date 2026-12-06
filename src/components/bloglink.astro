@@ -3,14 +3,15 @@ const { title, url, pubDate, tags } = Astro.props;
 ---
 
 <style>
-  li {
+  div {
     padding: 10px;
     list-style-type: square;
+    list-style-position: inside;
   }
 
   .tag {
     display: inline-block;
-    background: #e2e8f0;
+    background: var(--mono-blue);
     padding: 2px 8px;
     border-radius: 4px;
     margin-right: 4px;
@@ -24,12 +25,12 @@ const { title, url, pubDate, tags } = Astro.props;
   }
 </style>
 
-<li>
+<div>
   <a href={url}>{title}</a>
+  <span class="date">{pubDate?.toLocaleDateString()}</span>
   {tags && tags.length > 0 && (
     <p>
       {tags.map(tag => <span class="tag">{tag}</span>)}
     </p>
   )}
-  <span class="date">{pubDate?.toLocaleDateString()}</span>
-</li>
+</div>

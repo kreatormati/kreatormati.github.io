@@ -1,13 +1,39 @@
 ---
-const { title, description, img } = Astro.props;
+const { title, description, img, pubDate, tags = [] } = Astro.props;
 import Layout from "../layouts/layout.astro";
 ---
+<style>
+.tag {
+  display: inline-block;
+  background: var(--mono-blue);
+  padding: 2px 8px;
+  border-radius: 4px;
+  margin: 0.3rem;
+  font-size: 0.875rem;
+}
 
+.date {
+  color: #6b7280;
+  font-size: 1rem;
+  padding-top: 3rem;
+}
+</style>
 <Layout title={title}>
-  <div class="p-1">
-    <h1 class="text-5xl p-10">{title}</h1>
-    <hr>
-    {img && <img src={img} alt="" />}
+  <div>
+      <div class="p-1 pb-3">
+          <h1 class="text-4xl pb-3">{title}</h1>
+          <span class="date">{pubDate?.toLocaleDateString()}</span>
+          <span class="flex">
+              <p>TAG:</p>
+              {tags.length > 0 && (
+                <p>
+                  {tags.map(tag => <span class="tag">{tag}</span>)}
+                </p>
+              )}
+              {img && <img src={img} alt="" />}
+          </span>
+      </div>
+
     <div class="blog-content mobile-content">
       <slot />
     </div>
