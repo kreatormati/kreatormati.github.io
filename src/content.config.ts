@@ -13,7 +13,6 @@ const posts = defineCollection({
     updatedDate: z.coerce.date().optional(),
     tags: z.array(z.string()).optional(),
   }),
-  schema: ({ image }) => z.object({ ..., img: image().optional(), ... })
 });
 
 export const collections = { posts };
