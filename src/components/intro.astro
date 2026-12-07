@@ -3,12 +3,10 @@ import "../styles/global.css";
 ---
 
 <style>
-    html {
-        padding: 3rem;
-    }
+
     .container {
-        background-color: #403e41;
-        padding: 2rem;
+        background-color:var(--mono-dark);
+        padding: 1.5rem;
         margin: auto;
     }
 
@@ -16,31 +14,45 @@ import "../styles/global.css";
         justify-content: space-between;
     }
 
-    .container ul button {
-        margin: 10px;
+    .container ul {
+        display: flex;
+        padding: 10 0px;
     }
-    button {
+
+    .container ul li {
+        padding-right: 10px;
+    }
+        
+    .container ul li a {
         padding: 5 10px;
         background-color: var(--mono-purple);
     }
-</style>
-<div class="container">
-    <div class="flex">
-        <h1 class="text-4xl text-bold">k*****</h1>
-        <h3>aka kazumin/kreatormati</h3>
-    </div>
 
-    <hr class="p-3" />
+    @media (max-width:600px) {
+        .container {
+            font-size: 1rem;
+            padding: 1rem;
+            align-items: ;
+        }
+    }
+</style>
+<div>
+    <img style="object-fit: cover; object-position: center top; width: 1000px; height: 200px; display: flex;" src="../src/assets/image/2026-12-06_20-53.jpg" alt="">
+</div>
+<div class="container">
+    <h3>Introduction</h3>
     <p>
         A Unemployed Tech-larper, Student at Collage, Create Nothing but Github
         Repo
     </p>
-    <button><a href="mailto:kreatormati@disroot.org">Email</a></button>
-    <button><a href="mailto:kreatormati@gmail.com">Email (Backup)</a></button>
     <ul>
-        <li>
-            
-            
-        </li>
+        <li><a href="mailto:kreatormati@disroot.org">Email</a></li>
+        <li><a href="mailto:kreatormati@gmail.com">Email (Backup)</a></li>
+        <li><a href="mailto:kreatormati@gmail.com">Discord</a></li>
+        <li><a href="mailto:kreatormati@gmail.com">Bluesky</a></li>
+        <li><a href="mailto:kreatormati@gmail.com">Email (Backup)</a></li>
+        <li><a href="mailto:kreatormati@gmail.com">Email (Backup)</a></li>
+        <li><a href="mailto:kreatormati@gmail.com">Email (Backup)</a></li>
+
     </ul>
 </div>
