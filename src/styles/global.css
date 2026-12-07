@@ -132,7 +132,13 @@ hr {
   }
 }
 
+* {
+  box-sizing: border-box;
+}
 
+img {
+  max-width: 100%;
+}
 @media (max-width:600px) {
 
   html {
