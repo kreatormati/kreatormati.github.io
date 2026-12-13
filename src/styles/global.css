@@ -28,6 +28,13 @@ nav {
   font-size: 1.5rem;
 }
 
+nav h1 {
+   color: #D49A45; 
+   font-style: "InterDisplay"; 
+   font-weight: 400; 
+   align-self: center;
+}
+
 nav ul {
   display: flex;
 }
@@ -41,15 +48,16 @@ nav ul li {
 }
 
 .bodydiv {
-  padding:5% 25%;
-  display: block;
+  width: min(100% - 2rem, 760px);
+  margin-inline: auto;
+  padding-block: 2rem;
 }
 
 /*TEXT*/
 
 
-h1 {
-
+h1, h2 {
+  font-weight: 600;
 }
 
 h2 {
@@ -139,12 +147,16 @@ hr {
 img {
   max-width: 100%;
 }
-@media (max-width:600px) {
+@media (max-width:800px) {
 
   html {
     padding: 20px;
     font-size: 0.90rem;
   }
+
+  nav {
+    padding: 1rem;
+    }
   .bodydiv {
     padding: 0rem;
   }
