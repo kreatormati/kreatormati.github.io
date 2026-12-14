@@ -6,8 +6,7 @@ const { title, url, pubDate, tags } = Astro.props;
   div {
     padding: 10px;
     list-style-type: square;
-    list-style-position: inside;
-                    
+    list-style-position: inside;               
   }
 
   .tag {
@@ -19,9 +18,10 @@ const { title, url, pubDate, tags } = Astro.props;
   }
 
   .date {
-    color: #6b7280;
+    color: var(--mono-warm-grey);
     font-size: 0.875rem;
     margin-left: 8px;
+    padding: 0 10px
   }
 </style>
 
